@@ -1,0 +1,27 @@
+{
+  "retrieved": "2026-12-07",
+  "window": [
+    "2019-01-01",
+    "2024-12-31"
+  ],
+  "bitcoin": {
+    "source": "FRED CBBTCUSD (Coinbase Bitcoin)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+    "units": "USD per BTC",
+    "frequency": "daily, 7 days/week",
+    "n_obs": 2191,
+    "missing_values_dropped": 1,
+    "first": "2019-01-01",
+    "last": "2024-12-31"
+  },
+  "gold": {
+    "source": "Yahoo Finance GC=F (COMEX gold futures, continuous front month), daily close",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
+    "units": "USD per troy ounce",
+    "frequency": "exchange trading days",
+    "n_obs": 1511,
+    "missing_values_dropped": 0,
+    "first": "2019-01-02",
+    "last": "2024-12-31"
+  }
+}
